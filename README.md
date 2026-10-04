@@ -25,6 +25,13 @@
 | Log Retention | 2190 days (6 years) |
 | FAST Stages | 5 |
 
+## Generate your own version
+
+Everything in this repository came out of Merlin, from one set of answers. To
+get the same landing zone for your own company — your organization, regions
+and compliance — answer Merlin's questions and generate it. Merlin now also builds what runs on it: 25 workload archetypes, four of them shown end to end in [a complete example](https://github.com/Merlin-Studio/GCP-Terraform-Vertex-AI-RAG-GKE-Examples).
+Guest mode, no signup. **[Open Merlin →](https://app.merlin-studio.cloud)**
+
 ---
 
 ## 1. Organization Structure
