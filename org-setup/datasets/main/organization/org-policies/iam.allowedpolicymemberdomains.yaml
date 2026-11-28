@@ -1,4 +1,0 @@
-rules:
-- allow:
-    values:
-    - is:acme.com

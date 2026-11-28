@@ -1,3 +1,0 @@
-name: Production
-tag_bindings:
-  environment: $tag_values:environment/production

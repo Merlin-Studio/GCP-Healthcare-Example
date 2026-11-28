@@ -1,7 +1,0 @@
-billing_account: $defaults:billing_account
-prefix: $defaults:projects/prefix
-services:
-- storage.googleapis.com
-- iam.googleapis.com
-- cloudresourcemanager.googleapis.com
-- serviceusage.googleapis.com
