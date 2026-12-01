@@ -15,7 +15,7 @@
 
 ---
 
-> **Generated:** 2026-11-29T03:58:37.826983Z
+> **Generated:** 2026-12-01T04:25:45.578852Z
 > **Profile:** Standard
 > **Organization:** acme.com
 
@@ -259,7 +259,7 @@ Each stage runs as its own service account, created by `0-org-setup` in the auto
 
 | Setting | Value |
 |---------|-------|
-| Inbound Forwarding | Enabled |
+| Inbound Forwarding | Enabled (declared, **not generated**: no DNS policy or forwarding zone is built) |
 
 
 

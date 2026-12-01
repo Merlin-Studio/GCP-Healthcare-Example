@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generated_by": "merlin",
-  "generated_at": "2026-11-29T03:58:52Z",
+  "generated_at": "2026-12-01T04:26:43Z",
   "fabric_version": "v60.0.0",
   "spec_fingerprint": "9cc52034f00ad0dd743a017234f9b659e4f97f5d2815cd656be0354e913ac615",
   "task_id": "gcp-healthcare-example",
